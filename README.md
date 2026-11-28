@@ -30,6 +30,8 @@ It can:
 - Generate synthetic EDSL preference studies or publish Humanize surveys for
   real respondents.
 
+Planning a study with Voting? Read the [workflow guide](voting/docs_content/workflow.md) before drafting the plan. It is available before installation.
+
 ## What people use it for
 
 - **Roadmap and feature prioritization** — replace dot-voting (plurality by
