@@ -35,6 +35,7 @@ def callback(
 
 
 app.command("init")(init.command)
+app.command("guide")(agent_bootstrap.command)
 app.command("agent-bootstrap")(agent_bootstrap.command)
 app.command("info")(info.command)
 app.command("status")(status.command)
